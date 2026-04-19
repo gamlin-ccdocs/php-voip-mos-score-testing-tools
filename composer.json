@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/voip-mos-score-testing-tools",
+    "description": "VoIP Mos Score Testing Tools",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "voip",
+        "mos",
+        "score",
+        "testing",
+        "tools"
+    ],
+    "homepage": "https://vicistack.com/blog/voip-mos-score-testing-tools/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VoipMosScoreTestingTools\\": "src/"
+        }
+    }
+}
